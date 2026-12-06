@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05",
+ "generated_at": "2026-12-06",
  "offers": [
   {
    "id": "hd-10997",
@@ -172,23 +172,6 @@
    "updated_at": "2026-11-30 06:22:55"
   },
   {
-   "id": "hd-10985",
-   "source": "inteletravel_hotdeals",
-   "partner": "Caria Holidays",
-   "title": "Black Friday Sale",
-   "summary": "All-inclusive escape to Turkey Enjoy 7 night all-inclusive escapes to Turkey from just £707pp, with return flights and deposits from only £60pp!",
-   "description": "All-inclusive escape to Turkey Enjoy 7 night all-inclusive escapes to Turkey from just £707pp, with return flights and deposits from only £60pp!",
-   "image": "https://backofficephp-prod-media-storage.s3.us-east-2.amazonaws.com/media/hotdeals/10985.jpg",
-   "price_from": 707,
-   "currency": "GBP",
-   "category": null,
-   "destination_region": null,
-   "expires": "2026-12-05",
-   "url": null,
-   "book_method": "request",
-   "updated_at": "2026-11-26 09:32:43"
-  },
-  {
    "id": "hd-10979",
    "source": "inteletravel_hotdeals",
    "partner": "Silversea",
@@ -289,23 +272,6 @@
    "url": null,
    "book_method": "request",
    "updated_at": "2026-11-23 09:33:27"
-  },
-  {
-   "id": "hd-10947",
-   "source": "inteletravel_hotdeals",
-   "partner": "Hurtigruten – Black Friday Sale",
-   "title": "Hurtigruten – Black Friday Sale",
-   "summary": "Up to 50% off Turn bucket-list dreams into bookings! Save up to 50% off the following Original voyages on selected departures between December 2026 – April 2027. Book by: 5th December, 2026",
-   "description": "Up to 50% off Turn bucket-list dreams into bookings! Save up to 50% off the following Original voyages on selected departures between December 2026 – April 2027. Book by: 5th December, 2026",
-   "image": "https://backofficephp-prod-media-storage.s3.us-east-2.amazonaws.com/media/hotdeals/10947.jpg",
-   "price_from": null,
-   "currency": "GBP",
-   "category": null,
-   "destination_region": null,
-   "expires": "2026-12-05",
-   "url": null,
-   "book_method": "request",
-   "updated_at": "2026-11-17 10:07:09"
   },
   {
    "id": "hd-10939",
