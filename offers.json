@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06",
+ "generated_at": "2026-12-07",
  "offers": [
   {
    "id": "hd-10997",
@@ -204,40 +204,6 @@
    "url": null,
    "book_method": "request",
    "updated_at": "2026-11-30 06:38:14"
-  },
-  {
-   "id": "hd-10977",
-   "source": "inteletravel_hotdeals",
-   "partner": "Major Travel",
-   "title": "Hot Deal",
-   "summary": "15% OFF & $2,000 Resort Credit Enjoy 4 nights at Moon Palace Cancun Nizuc in a Superior Deluxe Garden View Room and 4 nights at Moon Palace The Grand Cancun in a Grand Deluxe Garden View Room, both on All Inclusive. Private return airport t",
-   "description": "15% OFF & $2,000 Resort Credit Enjoy 4 nights at Moon Palace Cancun Nizuc in a Superior Deluxe Garden View Room and 4 nights at Moon Palace The Grand Cancun in a Grand Deluxe Garden View Room, both on All Inclusive. Private return airport transfers are included. Only from £2955pp Book by: 6th December 2026",
-   "image": "https://backofficephp-prod-media-storage.s3.us-east-2.amazonaws.com/media/hotdeals/10977.jpg",
-   "price_from": 2955,
-   "currency": "GBP",
-   "category": null,
-   "destination_region": null,
-   "expires": "2026-12-06",
-   "url": null,
-   "book_method": "request",
-   "updated_at": "2026-11-30 06:56:47"
-  },
-  {
-   "id": "hd-10971",
-   "source": "inteletravel_hotdeals",
-   "partner": "MSC Cruise",
-   "title": "Black Friday Sale",
-   "summary": "Up to 30% off on 1000's of Cruises Black Friday with exclusive savings of up to 30% on on 1000's of Cruises Winter 2026/27 and Summer 2027. From Southampton sailings heading to Northern Europe or the Iberian coast, Mediterranean Fly & Cruis",
-   "description": "Up to 30% off on 1000's of Cruises Black Friday with exclusive savings of up to 30% on on 1000's of Cruises Winter 2026/27 and Summer 2027. From Southampton sailings heading to Northern Europe or the Iberian coast, Mediterranean Fly & Cruise packages from regional airports across the UK, to the Canary Islands and Caribbean, there are opportunities to suit your' needs.",
-   "image": "https://backofficephp-prod-media-storage.s3.us-east-2.amazonaws.com/media/hotdeals/10971.jpg",
-   "price_from": null,
-   "currency": "GBP",
-   "category": null,
-   "destination_region": null,
-   "expires": "2026-12-06",
-   "url": null,
-   "book_method": "request",
-   "updated_at": "2026-11-26 07:51:05"
   },
   {
    "id": "hd-10965",
